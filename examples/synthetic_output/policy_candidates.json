@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-12-02T15:37:19+08:00",
+  "source_file": "07-动态政策跟踪.md",
+  "source_sha256": "314a6cbde6846a47555ae9ea3fdc908ff16c61722f18621f76291f257c8d4eac",
+  "keywords": [
+    "病历",
+    "DIP",
+    "收费"
+  ],
+  "candidate_count": 4,
+  "candidates": [
+    {
+      "line": 5,
+      "text": "- 2026-01-01：虚构测试条目 A，涉及病历书写时限与病历质量自查。",
+      "matched_keywords": [
+        "病历"
+      ]
+    },
+    {
+      "line": 6,
+      "text": "- 2026-01-02：虚构测试条目 B，涉及 DIP 结算清单主要诊断核对。",
+      "matched_keywords": [
+        "DIP"
+      ]
+    },
+    {
+      "line": 7,
+      "text": "- 2026-01-03：虚构测试条目 C，涉及检查检验申请、报告与收费一致性。",
+      "matched_keywords": [
+        "收费"
+      ]
+    },
+    {
+      "line": 8,
+      "text": "- 2026-01-04：虚构测试条目 D，涉及药品、耗材和护理收费核对。",
+      "matched_keywords": [
+        "收费"
+      ]
+    }
+  ],
+  "application_status": "PENDING_MANUAL_REVIEW",
+  "warning": "候选条目仅提示可能影响，未核对原文、生效日和适用范围前不得改变病例结论。"
+}

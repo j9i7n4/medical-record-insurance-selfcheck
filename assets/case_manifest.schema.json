@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CaseManifest",
+  "type": "object",
+  "required": ["case_id", "created_at", "region", "hospital_level", "service_period", "policy_snapshot", "files"],
+  "properties": {
+    "case_id": {"type": "string", "minLength": 1},
+    "created_at": {"type": "string"},
+    "region": {"type": "string"},
+    "hospital_level": {"type": "string"},
+    "service_period": {"type": "string"},
+    "policy_snapshot": {
+      "type": "object",
+      "required": ["date", "sha256", "source_file", "status"],
+      "properties": {
+        "date": {"type": "string"},
+        "sha256": {"type": ["string", "null"]},
+        "source_file": {"type": ["string", "null"]},
+        "status": {"enum": ["CONFIGURED", "NOT_CONFIGURED"]},
+        "warning": {"type": "string"}
+      }
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source_id", "original_name", "format", "size_bytes", "sha256", "record_type", "extraction_status", "coverage", "privacy_action"],
+        "properties": {
+          "source_id": {"type": "string"},
+          "original_name": {"type": "string"},
+          "format": {"type": "string"},
+          "size_bytes": {"type": "integer", "minimum": 0},
+          "sha256": {"type": "string"},
+          "record_type": {"type": "string"},
+          "extraction_status": {"enum": ["EXTRACTED", "PARTIAL", "UNREADABLE", "NOT_PROCESSED"]},
+          "coverage": {"type": "object"},
+          "privacy_action": {"type": "string"}
+        }
+      }
+    }
+  }
+}

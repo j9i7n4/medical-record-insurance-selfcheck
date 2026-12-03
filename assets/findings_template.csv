@@ -1,0 +1,3 @@
+﻿finding_id,case_id,track,rule_id,rule_version,category,title,fact,evidence_ids,basis_refs,reasoning,counter_evidence,severity,confidence,financial_impact,status,next_verification,rectification_advice,owner,due_date,review_result,closed_at
+F001,CASE001,MEDICAL_RECORD_DEFECT,WR-01,v1.0,时限,首次病程记录超过8小时,入院时间与首次病程时间相差10小时,E001;E002,14-湖北省病历书写规范2025与医保自查.md PDF第78页,病历完成时间超过规范要求,暂无,MEDIUM,HIGH,UNKNOWN,SUSPECTED_PENDING_REVIEW,核对系统时间与急诊抢救情形,按真实情况完善时限管理并保留痕迹,,,,
+F002,CASE001,INSURANCE_SUSPECTED_RISK,PI-06,v1.0,真实性,检查收费缺少报告,收费明细存在CT收费但上传资料无对应报告,E003;E004,14-湖北省病历书写规范2025与医保自查.md 四吻合；03-一级医院自查实务与飞检重点.md,收费证据链不完整,可能存在外检或报告未上传,HIGH,MEDIUM,待核算,SUSPECTED_PENDING_REVIEW,补核申请单标本报告和退费冲正记录,先核实事实再按院内流程处理,,,,

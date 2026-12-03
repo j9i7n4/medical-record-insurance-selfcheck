@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+output/
+*.log
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Never commit real patient data or internal knowledge bases
+病例*/
+患者*/
+*真实病历*
+*结算清单*.xlsx
+*收费明细*.xlsx

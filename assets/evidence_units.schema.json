@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EvidenceUnits",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["evidence_id", "source_id", "location", "record_type", "event_time", "actor", "verbatim_excerpt", "normalized_fact", "extraction_method", "confidence"],
+    "properties": {
+      "evidence_id": {"type": "string", "pattern": "^E[0-9]{3,}$"},
+      "source_id": {"type": "string"},
+      "location": {"type": "string"},
+      "record_type": {"type": "string"},
+      "event_time": {"type": ["string", "null"]},
+      "actor": {"type": ["string", "null"]},
+      "verbatim_excerpt": {"type": "string"},
+      "normalized_fact": {"type": "string"},
+      "extraction_method": {"enum": ["TEXT", "PDF_TEXT", "VISUAL_OCR", "SHEET", "JSON"]},
+      "confidence": {"enum": ["HIGH", "MEDIUM", "LOW"]},
+      "notes": {"type": "string"}
+    }
+  }
+}

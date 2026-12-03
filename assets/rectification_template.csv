@@ -1,0 +1,3 @@
+﻿rectification_id,finding_id,problem,root_cause,action,responsible_department,responsible_person,due_date,evidence_required,review_method,review_date,reviewer,result,closed_date,remarks
+RT001,F001,首次病程记录超过8小时,时限管理不足,核实入院与书写时间；完善提醒和质控机制,医务科,,,电子病历日志、首程记录、整改记录,病案质控复查,,,,
+RT002,F002,检查收费缺少报告,资料链不完整,补核申请报告与收费记录；确认是否存在退费冲正,医保办,,,申请单、报告、收费明细、退费记录,医保办复核,,,,

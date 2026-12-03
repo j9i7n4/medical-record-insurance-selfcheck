@@ -1,0 +1,14 @@
+[
+  {"evidence_id":"E001","source_id":"S001","location":"住院志第1页","record_type":"住院志","event_time":"2026-11-01 08:00","actor":"患者","verbatim_excerpt":"入院时间2026-11-01 08:00","normalized_fact":"入院时间","extraction_method":"PDF_TEXT","confidence":"HIGH"},
+  {"evidence_id":"E002","source_id":"S002","location":"首次病程记录第1页","record_type":"首次病程记录","event_time":"2026-11-01 18:10","actor":"医师","verbatim_excerpt":"首次病程记录时间2026-11-01 18:10","normalized_fact":"首次病程完成时间","extraction_method":"PDF_TEXT","confidence":"HIGH"},
+  {"evidence_id":"E003","source_id":"S003","location":"收费明细第12行","record_type":"收费明细","event_time":"2026-11-02 09:00","actor":"收费系统","verbatim_excerpt":"CT检查 1次","normalized_fact":"CT收费","extraction_method":"SHEET","confidence":"HIGH"},
+  {"evidence_id":"E004","source_id":"S004","location":"报告清单","record_type":"检查检验资料","event_time":null,"actor":null,"verbatim_excerpt":"上传资料中未见对应CT报告","normalized_fact":"报告缺失","extraction_method":"TEXT","confidence":"MEDIUM"},
+  {"evidence_id":"E005","source_id":"S005","location":"手术知情同意书第1页","record_type":"知情同意","event_time":"2026-11-03 11:00","actor":"患者","verbatim_excerpt":"签署时间2026-11-03 11:00","normalized_fact":"知情同意签署时间","extraction_method":"VISUAL_OCR","confidence":"HIGH"},
+  {"evidence_id":"E006","source_id":"S006","location":"手术记录第1页","record_type":"手术记录","event_time":"2026-11-03 09:00","actor":"手术团队","verbatim_excerpt":"手术开始2026-11-03 09:00","normalized_fact":"手术实施时间","extraction_method":"PDF_TEXT","confidence":"HIGH"},
+  {"evidence_id":"E007","source_id":"S007","location":"结算清单第2页","record_type":"结算清单","event_time":"2026-11-05","actor":"病案","verbatim_excerpt":"主要诊断A","normalized_fact":"结算清单主要诊断A","extraction_method":"SHEET","confidence":"HIGH"},
+  {"evidence_id":"E008","source_id":"S008","location":"出院记录第1页","record_type":"出院记录","event_time":"2026-11-05","actor":"医师","verbatim_excerpt":"出院主要诊断B","normalized_fact":"出院诊断B","extraction_method":"PDF_TEXT","confidence":"HIGH"},
+  {"evidence_id":"E009","source_id":"S009","location":"医嘱单第20行","record_type":"医嘱单","event_time":"2026-11-04 08:00","actor":"医师","verbatim_excerpt":"药品停止","normalized_fact":"药品停止时间","extraction_method":"SHEET","confidence":"HIGH"},
+  {"evidence_id":"E010","source_id":"S003","location":"收费明细第25行","record_type":"收费明细","event_time":"2026-11-04 10:00","actor":"收费系统","verbatim_excerpt":"同种药品继续收费","normalized_fact":"停药后收费","extraction_method":"SHEET","confidence":"HIGH"},
+  {"evidence_id":"E011","source_id":"S010","location":"出院记录签名页","record_type":"出院记录","event_time":"2026-11-06 18:00","actor":"医师","verbatim_excerpt":"记录完成时间","normalized_fact":"出院记录完成时间","extraction_method":"PDF_TEXT","confidence":"HIGH"},
+  {"evidence_id":"E012","source_id":"S011","location":"出院小结第1页","record_type":"出院记录","event_time":"2026-11-05 10:00","actor":"医师","verbatim_excerpt":"出院时间","normalized_fact":"出院时间","extraction_method":"PDF_TEXT","confidence":"HIGH"}
+]
